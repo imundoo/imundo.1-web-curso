@@ -1,0 +1,68 @@
+
+body {
+background-color: rgba(204, 135, 70, 0.836);
+
+
+}
+
+h1{
+  border-radius: 15px;
+
+ border:  5px solid rgb(124, 42, 3); height: 10px;
+  padding: 75px;
+  color: rgb(255, 255, 255);
+  -webkit-text-stroke-width: 0.3px ;
+  -webkit-text-stroke-color: rgb(80, 7, 7) ;
+  
+
+
+
+}
+.card{
+   
+border-radius: 20px;
+   
+    border: 5px solid rgb(44, 13, 13) ;
+    width: 180px;
+    height: 310px;
+    text-align: center;
+
+    background-color: aliceblue;
+    
+}
+
+.card-img{
+
+    width: 80%;
+    height: 35%;
+    
+    margin: 0px;
+     border: 5px solid rgb(44, 13, 13) ;
+    
+    
+}
+
+.cartas{
+display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+
+}
+    
+.bt1{
+  width: 200px;
+  height: 100px;
+  border-radius: 15px;
+  background-color: greenyellow;
+  
+
+}
+.bt2{
+  width: 200px;
+  height: 100px;
+  border-radius: 15px;
+  background-color: red;
+  
+
+}
+
